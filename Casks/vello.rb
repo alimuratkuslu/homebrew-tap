@@ -1,6 +1,6 @@
 cask "vello" do
-  version "0.2.0"
-  sha256 "6492473c92b2dc994385fbdb097dd67f2d0938eaabe1fb5a9fcc7a6cbf9d9161"
+  version "0.2.1"
+  sha256 "e12994663ef4a914c21bf339b96c5ad0cf5c68682668a94e81f9790ee9e0c1fd"
 
   url "https://github.com/alimuratkuslu/vello/releases/download/v#{version}/Vello-#{version}.dmg"
   name "Vello"
